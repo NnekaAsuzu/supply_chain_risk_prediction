@@ -243,26 +243,26 @@ The database was subsequently subjected to data quality assessment, duplicate in
 
 ## Original Data Source
 
-The original project dataset was stored in an Azure SQL Database.
+This project uses a supplier quality and manufacturing dataset. Microsoft's [**Supplier Quality Analysis sample for Power BI**](https://learn.microsoft.com/en-us/power-bi/create-reports/sample-supplier-quality) is included as a related reference.
 
-The database contains manufacturing quality and operational information, including:
+The dataset contains manufacturing quality and operational information, including defect quantities, suppliers, plants, materials, defect types, and manufacturing downtime.
 
-- Manufacturing metrics.
-- Suppliers.
-- Plants.
-- Materials.
-- Material types.
-- Defects.
-- Defect types.
-- Subcategories.
-- Date information.
-- Defect category mappings.
+The original `Metrics` table contained **6,145 records**.
 
-The original operational metrics table contained:
+The project dataset was stored in an Azure SQL Database and organized across the following subject areas:
 
-**6,145 records.**
+- Manufacturing metrics
+- Suppliers
+- Plants
+- Materials and material types
+- Defects and defect types
+- Subcategories
+- Date information
+- Defect category mappings
 
-The final machine-learning dataset was generated from:
+Additional features, including historical supplier, plant, material, and defect risk measures, were engineered using SQL Server as part of this project.
+
+The final machine-learning dataset was generated from the SQL view:
 
 ```sql
 dbo.vw_ML_Features
