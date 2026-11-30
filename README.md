@@ -78,6 +78,15 @@ The project combines SQL-based data preparation, Python machine learning, manual
   - [Reproducibility](#reproducibility)
 - [Project Status](#project-status)
   - [Final Summary](#final-summary)
+  - [Project Visuals](#project-visuals)
+    - [1. SQL Data Validation and Feature Engineering](#1-sql-data-validation-and-feature-engineering)
+    - [2. Exploratory Data Analysis](#2-exploratory-data-analysis)
+    - [3. Classification Model Evaluation](#3-classification-model-evaluation)
+    - [4. Regression Model Evaluation](#4-regression-model-evaluation)
+    - [5. Model Explainability with SHAP](#5-model-explainability-with-shap)
+    - [6. Azure Machine Learning AutoML](#6-azure-machine-learning-automl)
+    - [7. Azure Machine Learning Deployment and Inference](#7-azure-machine-learning-deployment-and-inference)
+    - [8. Power BI Dashboard](#8-power-bi-dashboard)
 
 ---
 
@@ -1282,3 +1291,105 @@ The final held-out classification results achieved 91.44% accuracy and approxima
 The retained local MLflow model packages and reproducibility dataset provide a path for continued offline analysis without requiring active managed online endpoints.
 
 The project therefore documents both the historical cloud deployment workflow and the local reproducibility approach for continued portfolio use.
+
+
+## Project Visuals
+
+### 1. SQL Data Validation and Feature Engineering
+
+SQL Server was used to validate and clean the manufacturing data, investigate duplicate records, engineer features, and prepare the consolidated machine-learning dataset.
+
+**Data validation and cleaning**
+
+![SQL Data Validation](images/Sql/04_data_cleaning/phase_4a_data_validation_and_cleaning/06b_row_count_validation_metrics_vs_metrics_clean.png)
+
+**Engineered feature dataset**
+
+![Engineered Feature Dataset](images/Sql/06_feature_engineering/feature_preview.png)
+
+### 2. Exploratory Data Analysis
+
+Exploratory data analysis examined numerical relationships and manufacturing downtime patterns.
+
+**Correlation analysis**
+
+![Correlation Matrix](images/graphs/eda/correlation_matrix.png)
+
+**Downtime distribution**
+
+![Downtime Duration Distribution](images/graphs/eda/downtime_duration_distribution.png)
+
+### 3. Classification Model Evaluation
+
+The classification model was evaluated using a confusion matrix and permutation feature importance.
+
+**Confusion matrix**
+
+![Classification Confusion Matrix](images/graphs/classification/final_confusion_matrix.png)
+
+**Permutation feature importance**
+
+![Classification Permutation Importance](images/graphs/classification/classification_permutation_importance.png)
+
+### 4. Regression Model Evaluation
+
+The regression model was evaluated by comparing actual and predicted downtime values and examining residual patterns.
+
+**Actual vs. predicted downtime**
+
+![Regression Actual vs Predicted](images/graphs/regression/final_actual_vs_predicted.png)
+
+**Residual analysis**
+
+![Regression Residual Analysis](images/graphs/regression/final_residual_analysis.png)
+
+### 5. Model Explainability with SHAP
+
+SHAP summary plots were used to examine feature contributions to classification and regression predictions.
+
+**Classification SHAP summary**
+
+![Classification SHAP Summary](images/graphs/shap/automl_classification_shap_summary.png)
+
+**Regression SHAP summary**
+
+![Regression SHAP Summary](images/graphs/shap/automl_regression_shap_summary.png)
+
+### 6. Azure Machine Learning AutoML
+
+Azure Machine Learning AutoML was used to train and compare multiple models. VotingEnsemble was selected for both classification and regression.
+
+**Classification VotingEnsemble**
+
+![Azure ML Classification Voting Ensemble](images/azure_ml/auto_ml/classification/automl_classification_voting_ensemble.png)
+
+**Regression VotingEnsemble**
+
+![Azure ML Regression Voting Ensemble](images/azure_ml/auto_ml/Regression/automl_regression_voting_ensemble.png)
+
+### 7. Azure Machine Learning Deployment and Inference
+
+The selected classification and regression models were deployed to Azure ML managed online endpoints and tested through inference requests. Deployment status and traffic configuration were verified. The endpoints and deployments were subsequently deleted to avoid ongoing costs.
+
+**Classification endpoint deployment**
+
+![Azure ML Classification Endpoint Deployment](images/azure_ml/models_deployment/classification/endpoint_and_deployment_1.png)
+
+**Classification inference test**
+
+![Azure ML Classification Inference Test](images/azure_ml/models_deployment/classification/Endpoint%20Inference%20Test%20%E2%80%93%20Solozap%20Supplier_1.png)
+
+
+**Regression endpoint deployment**
+
+![Azure ML Regression Endpoint Deployment](images/azure_ml/models_deployment/regression/endpoint_and_deployment_1.png)
+
+**Regression inference test**
+
+![Azure ML Regression Inference Test](images/azure_ml/models_deployment/regression/Endpoint_Inference_Test_1.png)
+
+### 8. Power BI Dashboard
+
+The Power BI dashboard presents manufacturing supplier quality, downtime, and operational risk insights through interactive visualizations.
+
+![Manufacturing Supplier Quality Analytics Dashboard](images/power_bi/Manufacturing%20Supplier%20Quality%20Analytics%20Dashboard%20demo.gif)
