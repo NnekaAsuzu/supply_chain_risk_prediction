@@ -1,0 +1,2 @@
+Model,Optimization Metric,Cross-Validated R²,Cross-Validated MAE,Cross-Validated RMSE
+Tuned Random Forest,R²,0.2369184142379975,46.782009900520706,96.47453564387058

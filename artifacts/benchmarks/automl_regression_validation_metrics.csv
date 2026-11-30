@@ -1,0 +1,13 @@
+Metric,AutoML Validation Result
+R2,0.2832703005509808
+Explained Variance,0.28456
+MAE,45.419
+MAPE,164.52
+Median Absolute Error,23.484
+Normalized MAE,0.045511
+Normalized Median Absolute Error,0.023531
+Normalized RMSE,0.093922
+Normalized RMSLE,0.15284
+RMSE,93.734
+RMSLE,0.94987
+Spearman Correlation,0.46533

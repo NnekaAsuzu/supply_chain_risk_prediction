@@ -1,0 +1,2 @@
+Model,Optimization Metric,Cross-Validated Accuracy,Cross-Validated Precision,Cross-Validated Recall,Cross-Validated F1 Score,Cross-Validated ROC-AUC
+Tuned Random Forest,F1 Score,0.9155642949729735,0.8796707772002389,0.8897303060085623,0.8846410173733066,0.9579927737769166

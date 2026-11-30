@@ -1,0 +1,10 @@
+Metric,AutoML Validation Result
+Accuracy,0.913254
+F1 Macro,0.905603
+F1 Micro,0.913254
+F1 Weighted,0.912997
+Precision Macro,0.908437
+Recall Macro,0.903309
+AUC Macro,0.966837
+AUC Micro,0.9694
+AUC Weighted,0.966837

@@ -1,0 +1,3 @@
+Task,Training Asset,AutoML Job ID,Best Model,Optimization Metric,Best Validation Result,Best-Model Artifact
+Classification,supplier-downtime-automl-classification-data:2,loving_sheep_rb808gdnts,VotingEnsemble,AUC_weighted,0.9668368672277964,azureml_loving_sheep_rb808gdnts_18_output_mlflow_log_model_1413380534:1
+Regression,supplier-downtime-automl-regression-training-data:1,cool_office_zhhy5sqmmp,VotingEnsemble,R2Score,0.2832703005509808,azureml:azureml_cool_office_zhhy5sqmmp_18_output_mlflow_log_model_301052948:1

@@ -1,0 +1,434 @@
+test_index,Production_Year,Production_Month,Production_Quarter,VendorName,PlantLocation,MaterialTypeName,DefectName,DefectTypeName,SubCategoryName,DefectQty,IsExtremeDefect,Historical_Plant_Failure_Rate,Historical_Plant_Event_Count,Historical_Vendor_Failure_Rate,Historical_Vendor_Event_Count,Historical_Material_Failure_Rate,Historical_Defect_Failure_Rate
+3993,2014,9,3,Subdrill,"Indianapolis, IN",Controllers,Damaged,Impact,Mechanicals,9,0,0,698,0,232,0,0
+4131,2014,10,4,Damdexon,"Cincinnati, OH",Corrugate,Cracked,Impact,Logistics,45,0,0,252,0,47,0,0
+3966,2014,9,3,Instrip,"Rockford, IL",Carton,Bad Bond,Impact,Packaging,45,0,0,215,0,53,0,0
+3531,2014,3,1,Scotquote,"Madison, WI",Corrugate,Gap Variation,Impact,Logistics,0,0,0,144,0,68,0,0
+4031,2014,9,3,Xx-way,"Northbrook, IL",Corrugate,Poor Pairing,Impact,Packaging,100,0,0,270,0,371,0,0
+5174,2014,4,2,Scotquote,"Naperville, IL",Corrugate,Corrugate Falling Apart,Rejected,Logistics,1246,0,0,154,0,82,0,0
+2797,2013,6,2,Dentocity,"Chicago, IL",Film,Misc,Impact,Materials & Components,4232,0,0,194,0,42,0,0
+3382,2014,1,1,Zoofan,"Monon, IN",Raw Materials,Out of Spec,Impact,Goods & Services,4266,0,0,182,0,41,0,0
+5656,2014,10,4,Zentrax,"Naperville, IL",Film,Split Seams,Rejected,Logistics,11570,0,0,207,0,19,0,0
+4296,2014,12,4,Sanlab,"Bangor, MI",Corrugate,Warping,Impact,Logistics,12460,0,0,245,0,167,0,0
+4603,2013,5,2,Canemedkix,"Green Bay, WI",Raw Materials,Wrong material,Rejected,Mechanicals,125,0,0,18,0,8,0,0
+5246,2014,5,2,Xx-way,"Detroit, MI",Corrugate,Dirty,Rejected,Packaging,1068,0,0,291,0,293,0,0
+1464,2014,5,2,Sanlab,"Monon, IN",Corrugate,Incorrect Material,No Impact,Goods & Services,2670,0,0,227,0,118,0,0
+3708,2014,5,2,Yearlex,"Cincinnati, OH",Corrugate,Folding - Wrong Crease,Impact,Logistics,445,0,0,169,0,32,0,0
+4089,2014,10,4,Scotquote,"Madison, WI",Corrugate,Cracked,Impact,Logistics,0,0,0,227,0,138,0,0
+2410,2013,1,1,Silverfase,"Indianapolis, IN",Carton,Bad Seams,Impact,Mechanicals,11,0,0,8,0,0,1,0
+429,2013,5,2,Xx-way,"Detroit, MI",Corrugate,Delamination,No Impact,Packaging,2136,0,0,75,0,96,0,0
+5502,2014,8,3,Sanlab,"Monon, IN",Corrugate,Delamination,Rejected,Goods & Services,882,0,0,254,0,139,0,0
+4815,2013,10,4,Dentocity,"Monon, IN",Film,Wrong Label,Rejected,Goods & Services,46725,0,0,139,0,91,0,0
+4142,2014,10,4,Damdexon,"Cincinnati, OH",Corrugate,Misc,Impact,Logistics,6319,0,0,260,0,53,0,0
+5104,2014,3,1,Plustax,"Springfield, IL",Batteries,Warped,Rejected,Logistics,2670,0,0,264,0,152,0,0
+4069,2014,10,4,Reddoit,"Cincinnati, OH",Corrugate,Wrong Fasteners,Impact,Logistics,18,0,0,234,0,636,0,0
+4751,2013,9,3,Dentocity,"Toledo, OH",Tape,Weak Wrap,Rejected,Mechanicals,26700,0,0,60,0,84,1,0
+3671,2014,4,2,Reddoit,"Davenport, IA",Corrugate,Bad Seams,Impact,Logistics,499,0,0,8,0,483,0,0
+3062,2013,9,3,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,107,0,0,181,0,312,0,0
+3610,2014,3,1,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,534,0,0,274,0,459,0,0
+3145,2013,10,4,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,89,0,0,109,0,344,0,0
+2548,2013,3,1,Reddoit,"Cincinnati, OH",Corrugate,Wrong  Size,Impact,Logistics,1602,0,0,14,0,65,0,0
+3407,2014,1,1,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,223,0,0,130,0,404,0,0
+4621,2013,5,2,Xx-way,"Detroit, MI",Corrugate,Skewed,Rejected,Packaging,468,0,0,82,0,111,0,0
+3040,2013,9,3,Quotelane,"Bangor, MI",Labels,Film Not Sealing,Impact,Logistics,5525,0,0,34,0,95,0,0
+3374,2014,1,1,Plustax,"Bangor, MI",Batteries,Warped,Impact,Logistics,0,0,0,60,0,121,0,0
+1594,2014,7,3,Plustax,"Springfield, IL",Batteries,Print Problems,No Impact,Logistics,4,0,0,332,0,207,0,0
+2474,2013,2,1,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,107,0,0,18,0,38,0,0
+3571,2014,3,1,Scotquote,"Madison, WI",Corrugate,Bad Seams,Impact,Logistics,534,0,0,156,0,75,0,0
+5212,2014,4,2,Reddoit,"Joliet, IL",Corrugate,Wrong  Size,Rejected,Packaging,9065,0,0,17,0,484,0,0
+3970,2014,9,3,Reddoit,"Springfield, IL",Corrugate,Poor Pairing,Impact,Logistics,1068,0,0,352,0,597,0,0
+3767,2014,6,2,Instrip,"Rockford, IL",Carton,Too Heavy,Impact,Packaging,17516,0,0,167,0,47,0,0
+3614,2014,3,1,Quotelane,"Elgin, IL",Film,Split Seams,Impact,Mechanicals,16951,0,0,65,0,216,0,0
+3162,2013,11,4,Subdrill,"Indianapolis, IN",Controllers,Warped,Impact,Mechanicals,178,0,0,344,0,149,0,0
+4187,2014,11,4,Solholdings,"Madison, WI",Film,Misc,Impact,Logistics,11791,0,0,239,0,109,0,0
+5060,2014,2,1,Quotelane,"Indianapolis, IN",Labels,Misc,Rejected,Mechanicals,0,0,0,495,0,187,0,0
+5421,2014,7,3,Xx-way,"Detroit, MI",Corrugate,Wrong Fasteners,Rejected,Packaging,8522,0,0,350,0,339,0,0
+2992,2013,9,3,Plustax,"Springfield, IL",Controllers,Warped,Impact,Logistics,2759,0,0,164,0,79,0,0
+3290,2013,12,4,Sunjob,"Northbrook, IL",Electrolytes,Mixed Parts,Impact,Packaging,513,0,0,166,0,11,0,0
+2935,2013,8,3,Ontotam,"Grand Rapids, MI",Carton,Bowed/Warped,Impact,Electrical,17622,0,0,46,0,43,0,0
+3747,2014,6,2,Planethouse,"Northbrook, IL",Hardware,Misc,Impact,Packaging,8900,0,0,229,0,45,0,0
+3132,2013,10,4,Ganjazone,"Detroit, MI",Electrolytes,Open Caps,Impact,Packaging,18423,0,0,149,0,19,0,0
+2595,2013,3,1,Plustax,"Springfield, IL",Batteries,Warped,Impact,Logistics,14098,0,0,38,0,16,0,0
+5517,2014,9,3,Recode,"Green Bay, WI",Carton,Bad Bond,Rejected,Mechanicals,19224,0,0,105,0,61,0,0
+3166,2013,11,4,Xx-way,"Northbrook, IL",Corrugate,Bad Seams,Impact,Packaging,898,0,0,134,0,184,0,0
+5662,2014,10,4,Quotelane,"Naperville, IL",Film,Split Seams,Rejected,Logistics,1,0,0,209,0,340,0,0
+3969,2014,9,3,Reddoit,"Springfield, IL",Corrugate,Poor Pairing,Impact,Logistics,997,0,0,351,0,596,0,0
+2704,2013,4,2,Reddoit,"Madison, WI",Corrugate,Weak Walls,Impact,Logistics,401,0,0,35,0,111,0,0
+2409,2013,1,1,Dentocity,"Monon, IN",Film,Splice,Impact,Goods & Services,0,0,0,5,0,3,0,0
+3066,2013,9,3,Ontotam,"Monon, IN",Carton,Bad Carton Packaging,Impact,Goods & Services,24297,0,0,134,0,58,0,0
+2718,2013,4,2,Indi-dox,"Gary, IN",Corrugate,Warping,Impact,Mechanicals,625,0,0,10,0,5,0,0
+2973,2013,8,3,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,36,0,0,163,0,270,0,0
+1578,2014,6,2,Dentocity,"Chicago, IL",Film,Misc,No Impact,Materials & Components,5821,0,0,636,0,133,0,0
+2735,2013,4,2,Reddoit,"Springfield, IL",Corrugate,Gap Variation,Impact,Logistics,1068,0,0,81,0,120,0,0
+2666,2013,4,2,Zentrax,"Madison, WI",Labels,No Print,Impact,Logistics,66750,0,0,27,0,2,0,0
+2479,2013,2,1,Xx-way,"Detroit, MI",Corrugate,Bad Seams,Impact,Packaging,1402,0,0,13,0,18,0,0
+3587,2014,3,1,Xx-way,"Detroit, MI",Corrugate,Bad Seams,Impact,Packaging,21360,0,0,249,0,275,0,0
+2537,2013,3,1,Daltfax,"Green Bay, WI",Raw Materials,Foreign Material,Impact,Mechanicals,23,0,0,2,0,6,0,0
+1487,2014,5,2,Ganjazone,"Detroit, MI",Electrolytes,Bad Fit,No Impact,Packaging,58740,0,0,304,0,30,0,0
+2953,2013,8,3,Reddoit,"Madison, WI",Corrugate,Bad Seams,Impact,Logistics,89,0,0,71,0,262,0,0
+4406,2013,2,1,Bamtechnology,"Detroit, MI",Labels,Print Impression,Rejected,Packaging,12994,0,0,22,0,4,0,0
+2622,2013,3,1,Sanin,"Cincinnati, OH",Controllers,Components Stuck,Impact,Logistics,48683,0,0,23,1,3,0,0
+3977,2014,9,3,Reddoit,"Springfield, IL",Corrugate,Poor Pairing,Impact,Logistics,997,0,0,353,0,601,0,0
+4223,2014,11,4,Recode,"Gary, IN",Composites,Misc,Impact,Mechanicals,32107,0,0,61,0,95,0,0
+3036,2013,9,3,Subdrill,"Indianapolis, IN",Composites,Mixed Product,Impact,Mechanicals,1,0,0,254,0,101,0,0
+5015,2014,1,1,Quotelane,"Indianapolis, IN",Labels,Misc,Rejected,Mechanicals,0,0,0,451,0,155,0,0
+3592,2014,3,1,Labdox,"Bangor, MI",Drives,Bad Tops,Impact,Logistics,2430,0,0,112,0,4,0,0
+4221,2014,11,4,Trio-dax,"Chicago, IL",Glass,Packaging Damaged,Impact,Materials & Components,0,0,0,826,0,229,0,0
+3490,2014,2,1,Planethouse,"Northbrook, IL",Hardware,Cut Wires,Impact,Packaging,890,0,0,194,0,30,0,0
+2530,2013,2,1,Subdrill,"Indianapolis, IN",Controllers,Poor  Adhesion,Impact,Mechanicals,4,0,0,90,0,43,0,0
+4014,2014,9,3,Reddoit,"Springfield, IL",Corrugate,Poor Pairing,Impact,Logistics,2670,0,0,362,0,617,0,0
+2551,2013,3,1,Lexiplus,"Skokie, IL",Raw Materials,Out of Spec,Impact,Mechanicals,1024,0,0,13,0,0,0,0
+5640,2014,10,4,Planethouse,"Northbrook, IL",Hardware,Crack,Rejected,Packaging,81168,0,0,277,0,58,0,0
+2685,2013,4,2,Yearlex,"Joliet, IL",Labels,Incorrect Material,Impact,Packaging,26700,0,0,5,0,9,0,0
+2588,2013,3,1,Instrip,"Rockford, IL",Carton,Unsealed Cartons,Impact,Packaging,16421,0,0,28,0,10,0,0
+5664,2014,10,4,Solholdings,"Rockford, IL",Film,Wrong Shade of Color,Rejected,Packaging,15,0,0,244,0,93,0,0
+5641,2014,10,4,Plustax,"Madison, WI",Controllers,Warped,Rejected,Logistics,6,0,0,222,0,248,0,0
+764,2013,10,4,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,No Impact,Logistics,27,0,0,104,0,328,0,0
+3512,2014,3,1,Reddoit,"Cincinnati, OH",Corrugate,Folding - Wrong Crease,Impact,Logistics,178,0,0,140,0,438,0,0
+2604,2013,3,1,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,45,0,0,39,0,81,0,0
+2838,2013,6,2,Plustax,"Springfield, IL",Composites,Tubs Stuck,Impact,Logistics,320400,1,0,126,0,59,0,0
+3829,2014,6,2,Sanlab,"Bangor, MI",Corrugate,Wrong  Size,Impact,Logistics,73,0,0,149,0,127,0,0
+3448,2014,2,1,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,72,0,0,136,0,418,0,0
+5424,2014,7,3,Solholdings,"Rockford, IL",Film,Expired,Rejected,Packaging,4895,0,0,195,0,71,0,0
+2587,2013,3,1,Dentocity,"Monon, IN",Film,Damaged Rolls,Impact,Goods & Services,15241,0,0,39,0,24,0,0
+3856,2014,7,3,Xx-way,"Detroit, MI",Corrugate,Wrong Fasteners,Impact,Packaging,1869,0,0,348,0,337,0,0
+3274,2013,12,4,Sunjob,"Northbrook, IL",Electrolytes,Incorrect Material,Impact,Packaging,513,0,0,161,0,9,0,0
+2572,2013,3,1,Dentocity,"Monon, IN",Labels,Print Impression,Impact,Goods & Services,15119,0,0,37,0,23,0,0
+5860,2014,11,4,Dentocity,"Chicago, IL",Film,Wrong Makeup,Rejected,Materials & Components,1215,0,0,827,0,173,0,0
+2753,2013,5,2,Ganjazone,"Detroit, MI",Electrolytes,Short Valves,Impact,Packaging,12816,0,0,69,0,7,0,0
+2491,2013,2,1,Solholdings,"Detroit, MI",Molds,Rough Tops,Impact,Packaging,54144,0,0,21,0,4,0,0
+3939,2014,8,3,Reddoit,"Springfield, IL",Corrugate,Poor Pairing,Impact,Logistics,1068,0,0,344,0,583,0,0
+4256,2014,12,4,Plustax,"Bangor, MI",Batteries,Tubs Stuck,Impact,Logistics,116,0,0,241,0,294,0,0
+3961,2014,8,3,Xx-way,"Northbrook, IL",Corrugate,Gap Variation,Impact,Packaging,178,0,0,262,0,355,0,0
+2898,2013,7,3,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,89,0,0,144,0,219,0,0
+3842,2014,7,3,Planethouse,"Northbrook, IL",Hardware,Misc,Impact,Packaging,178,0,0,248,0,49,0,0
+3451,2014,2,1,Sanlab,"Monon, IN",Corrugate,Weak Walls,Impact,Goods & Services,690,0,0,189,0,93,0,0
+2596,2013,3,1,Instrip,"Rockford, IL",Carton,Carton Delamination,Impact,Packaging,45,0,0,30,0,12,0,0
+2897,2013,7,3,Dentocity,"Chicago, IL",Labels,Tension Issues,Impact,Materials & Components,14301,0,0,234,0,56,0,0
+3359,2014,1,1,Reddoit,"Springfield, IL",Corrugate,Gap Variation,Impact,Logistics,1068,0,0,236,0,399,0,0
+5193,2014,4,2,Bamtechnology,"Detroit, MI",Labels,Wrong Shade of Color,Rejected,Packaging,4094,0,0,269,0,38,0,0
+3905,2014,8,3,Technodax,"Bangor, MI",Molds,Contamination,Impact,Logistics,75,0,0,166,0,2,0,0
+4219,2014,11,4,Sanlab,"Bangor, MI",Corrugate,Warping,Impact,Logistics,1847,0,0,230,0,162,0,0
+3971,2014,9,3,Instrip,"Rockford, IL",Carton,Bad Bond,Impact,Packaging,5,0,0,218,0,55,0,0
+3652,2014,4,2,Plustax,"Madison, WI",Controllers,Dimensions Wrong,Impact,Logistics,2003,0,0,168,0,179,0,0
+2630,2013,3,1,Planethouse,"Northbrook, IL",Hardware,Crack,Impact,Packaging,45,0,0,41,0,7,0,0
+3081,2013,10,4,Sanlab,"Monon, IN",Corrugate,Delamination,Impact,Goods & Services,623,0,0,137,0,57,0,0
+5278,2014,5,2,Xx-way,"Detroit, MI",Corrugate,Incorrect Vertical Size,Rejected,Packaging,2604,0,0,306,0,303,0,0
+5327,2014,6,2,Quotelane,"Green Bay, WI",Film,Misc,Rejected,Mechanicals,8476,0,0,88,0,278,0,0
+5812,2014,11,4,Damdexon,"Cincinnati, OH",Corrugate,Wrong Fasteners,Rejected,Logistics,66,0,0,272,0,56,0,0
+3616,2014,3,1,Bamtechnology,"Detroit, MI",Labels,Missing Labels,Impact,Packaging,1780,0,0,251,0,31,0,0
+5331,2014,6,2,Solholdings,"Detroit, MI",Molds,Soft Sides,Rejected,Packaging,0,0,0,316,0,50,0,0
+4195,2014,11,4,Damdexon,"Cincinnati, OH",Corrugate,Weak Walls,Impact,Logistics,89,0,0,278,0,60,0,0
+5897,2014,12,4,Keyzunbase,"Detroit, MI",Molds,Other,Rejected,Packaging,17800,0,0,416,0,51,0,0
+3990,2014,9,3,Donremlane,"Cincinnati, OH",Tape,Misc,Impact,Logistics,1,0,0,221,0,1,1,0
+3144,2013,10,4,Scotfase,"Toledo, OH",Raw Materials,Odor,Impact,Mechanicals,1709,0,0,99,0,8,0,0
+758,2013,10,4,Whitekix,"Monon, IN",Raw Materials,Foreign Material,No Impact,Goods & Services,18,0,0,140,1,1,0,0
+2884,2013,7,3,Reddoit,"Madison, WI",Corrugate,Bad Seams,Impact,Logistics,0,0,0,57,0,215,0,0
+5087,2014,2,1,Bamtechnology,"Detroit, MI",Labels,Streaks,Rejected,Packaging,29815,0,0,213,0,27,0,0
+3914,2014,8,3,Scotquote,"Madison, WI",Corrugate,Errors in Packaging,Impact,Logistics,534,0,0,202,0,123,0,0
+5932,2014,12,4,Gravemedia,"Monon, IN",Film,Slitting Erorrs,Rejected,Goods & Services,12460,0,0,415,0,13,0,0
+3135,2013,10,4,Reddoit,"Madison, WI",Raw Materials,Damaged in Transit,Impact,Logistics,0,0,0,94,0,341,0,0
+3254,2013,12,4,Dentocity,"Monon, IN",Labels,Roll Tension,Impact,Goods & Services,7120,0,0,166,0,105,0,0
+2508,2013,2,1,Dentocity,"Monon, IN",Labels,Print Impression,Impact,Goods & Services,35028,0,0,28,0,19,0,0
+2452,2013,1,1,Xx-way,"Detroit, MI",Corrugate,Bad Flaps,Impact,Packaging,913,0,1,10,0,9,0,0
+5092,2014,3,1,Scotquote,"Naperville, IL",Corrugate,Delamination,Rejected,Logistics,134,0,0,134,0,64,0,0
+3440,2014,2,1,Sanlab,"Bangor, MI",Corrugate,Warping,Impact,Logistics,1211,0,0,90,0,91,0,0
+2605,2013,3,1,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,178,0,0,40,0,82,0,0
+3199,2013,11,4,Instrip,"Rockford, IL",Carton,Carton Delamination,Impact,Packaging,45,0,0,95,0,32,0,0
+5271,2014,5,2,Quotelane,"Naperville, IL",Film,Split Seams,Rejected,Logistics,0,0,0,172,0,250,0,0
+3886,2014,7,3,Ontotam,"Monon, IN",Carton,Poor Seam,Impact,Goods & Services,119616,0,0,245,0,114,0,0
+2851,2013,6,2,Ontotam,"Monon, IN",Carton,Sealed Together Internally,Impact,Goods & Services,42737,0,0,86,0,39,0,0
+2798,2013,6,2,Reddoit,"Madison, WI",Corrugate,Bad Seams,Impact,Logistics,31,0,0,44,0,148,0,0
+5096,2014,3,1,Keyzunbase,"Detroit, MI",Molds,Top Too Small,Rejected,Packaging,9256,0,0,216,0,21,0,0
+2402,2013,1,1,Reddoit,"Bangor, MI",Corrugate,Wrong Shade of Color,Impact,Logistics,15,0,1,1,0,9,0,0
+4065,2014,10,4,Xx-way,"Northbrook, IL",Corrugate,Poor Pairing,Impact,Packaging,134,0,0,278,0,376,0,0
+4032,2014,9,3,Xx-way,"Northbrook, IL",Corrugate,Poor Pairing,Impact,Packaging,112,0,0,271,0,372,0,0
+2860,2013,6,2,Reddoit,"Madison, WI",Corrugate,Delamination,Impact,Logistics,445,0,0,50,0,192,0,0
+4295,2014,12,4,Reddoit,"Cincinnati, OH",Corrugate,Gaps,Impact,Logistics,107,0,0,313,0,704,0,0
+4174,2014,11,4,Ganjazone,"Detroit, MI",Electrolytes,Short Walls,Impact,Packaging,6141,0,0,404,0,37,0,0
+551,2013,7,3,Xx-way,"Detroit, MI",Corrugate,Delamination,No Impact,Packaging,1402,0,0,119,0,137,0,0
+5319,2014,6,2,Dentocity,"Monon, IN",Film,Misc,Rejected,Goods & Services,13795,0,0,236,0,130,0,0
+3782,2014,6,2,Reddoit,"Springfield, IL",Corrugate,Poor Pairing,Impact,Logistics,445,0,0,316,0,525,0,0
+3411,2014,1,1,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,356,0,0,242,0,408,0,0
+2864,2013,6,2,Dentocity,"Monon, IN",Film,Expired,Impact,Goods & Services,57662,0,0,93,0,52,0,0
+3297,2013,12,4,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,89,0,0,228,0,389,0,0
+3850,2014,7,3,Plustax,"Madison, WI",Batteries,Foreign objects found,Impact,Logistics,10,0,0,187,0,211,0,0
+5615,2014,9,3,Ontotam,"Monon, IN",Carton,Poor Seam,Rejected,Goods & Services,4059,0,0,309,0,124,0,0
+2759,2013,5,2,Xx-way,"Detroit, MI",Corrugate,Wrong  Size,Impact,Packaging,215,0,0,72,0,93,0,0
+4133,2014,10,4,Lazap,"Milwaukee, WI",Raw Materials,Foreign Material,Impact,Logistics,1602,0,0,68,0,11,0,0
+3004,2013,9,3,Reddoit,"Bangor, MI",Corrugate,Bad Seams,Impact,Logistics,11,0,0,29,0,289,0,0
+5293,2014,5,2,Reddoit,"Joliet, IL",Corrugate,Damaged in Transit,Rejected,Packaging,178,0,0,18,0,508,0,0
+3734,2014,5,2,Subdrill,"Indianapolis, IN",Composites,Wrong Shade of Color,Impact,Mechanicals,45,0,0,633,0,219,0,0
+5665,2014,10,4,O-ace,"Joliet, IL",Electrolytes,Incorrect Dimensions,Rejected,Packaging,183785,1,0,31,1,1,0,0
+4163,2014,11,4,Plustax,"Cincinnati, OH",Batteries,Tubs Stuck,Impact,Logistics,0,0,0,265,0,268,0,0
+5540,2014,9,3,Sanlab,"Monon, IN",Corrugate,Delamination,Rejected,Goods & Services,423,0,0,266,0,142,0,0
+3651,2014,4,2,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,67,0,0,155,0,472,0,0
+5458,2014,8,3,Quotelane,"Indianapolis, IN",Film,Split Seams,Rejected,Mechanicals,0,0,0,680,0,302,0,0
+2578,2013,3,1,Xx-way,"Detroit, MI",Corrugate,Bad Seams,Impact,Packaging,601,0,0,35,0,49,0,0
+2544,2013,3,1,Indi-dox,"Gary, IN",Corrugate,Print defects,Impact,Mechanicals,2003,0,1,3,0,0,0,0
+4314,2013,1,1,Xx-way,"Detroit, MI",Corrugate,Dimensions - Bad Finishing,Rejected,Packaging,438,0,1,2,1,2,0,0
+3586,2014,3,1,Xx-way,"Detroit, MI",Corrugate,Delamination,Impact,Packaging,1402,0,0,248,0,274,0,0
+4695,2013,7,3,Instrip,"Rockford, IL",Carton,Unsealed Cartons,Rejected,Packaging,32040,0,0,60,0,18,0,0
+3240,2013,11,4,Subdrill,"Indianapolis, IN",Controllers,Mixed Product,Impact,Mechanicals,1,0,0,384,0,165,0,0
+3188,2013,11,4,Quotelane,"Naperville, IL",Drives,Holes,Impact,Logistics,1,0,0,88,0,106,0,0
+3323,2013,12,4,Plustax,"Springfield, IL",Controllers,Warped,Impact,Logistics,1602,0,0,229,0,111,0,0
+2844,2013,6,2,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,1068,0,0,131,0,181,0,0
+2904,2013,7,3,Ontotam,"Monon, IN",Carton,Bad Carton Packaging,Impact,Goods & Services,6898,0,0,98,0,41,0,0
+3425,2014,1,1,Sanlab,"Monon, IN",Corrugate,Bad Seams,Impact,Goods & Services,979,0,0,186,0,86,0,0
+3152,2013,11,4,Keyzunbase,"Detroit, MI",Molds,Narrow Tops,Impact,Packaging,2519,0,0,153,0,10,0,0
+2778,2013,5,2,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,1335,0,0,101,0,142,0,0
+2528,2013,2,1,Ganjazone,"Detroit, MI",Electrolytes,Incomplete Molding,Impact,Packaging,12282,0,0,24,1,1,0,0
+4270,2014,12,4,K-is,"Indianapolis, IN",Raw Materials,Foreign Material,Impact,Mechanicals,23,0,0,867,0,16,0,0
+3668,2014,4,2,Sanin,"Cincinnati, OH",Controllers,Warped,Impact,Logistics,27395,0,0,161,0,28,0,0
+5454,2014,8,3,Planethouse,"Northbrook, IL",Hardware,Wrong Shade of Color,Rejected,Packaging,95319,0,0,256,0,51,0,0
+2806,2013,6,2,Trio-dax,"Chicago, IL",Glass,Bad Bearings,Impact,Materials & Components,22,0,0,206,0,65,0,0
+3369,2014,1,1,Plustax,"Springfield, IL",Batteries,Tubs Stuck,Impact,Logistics,534,0,0,240,0,120,0,0
+3250,2013,12,4,Xx-way,"Northbrook, IL",Corrugate,Skewed,Impact,Packaging,89,0,0,157,0,204,0,0
+3324,2013,12,4,Ontotam,"Rockford, IL",Carton,Sealed Together Internally,Impact,Packaging,7120,0,0,105,0,75,0,0
+3975,2014,9,3,Reddoit,"Cincinnati, OH",Corrugate,Weak Walls,Impact,Logistics,6,0,0,217,0,599,0,0
+4652,2013,6,2,Solholdings,"Rockford, IL",Labels,No Bar Code,Rejected,Packaging,8366,0,0,54,0,18,0,0
+2393,2013,1,1,Reddoit,"Springfield, IL",Corrugate,Weak Walls,Impact,Logistics,534,0,1,2,1,1,1,1
+2619,2013,3,1,Quotelane,"Northbrook, IL",Film,No Adhesive,Impact,Packaging,89,0,0,38,0,28,0,0
+2714,2013,4,2,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,27,0,0,31,0,112,0,0
+4260,2014,12,4,Dentocity,"Chicago, IL",Film,Failed Tension Test,Impact,Materials & Components,5140,0,0,855,0,182,0,0
+683,2013,9,3,Xx-way,"Detroit, MI",Corrugate,Dimensions - Bad Finishing,No Impact,Packaging,890,0,0,132,0,149,0,0
+4122,2014,10,4,Keyzunbase,"Bangor, MI",Molds,Other,Impact,Logistics,3,0,0,209,0,48,0,0
+3197,2013,11,4,Xx-way,"Detroit, MI",Corrugate,Skewed,Impact,Packaging,1402,0,0,164,0,192,0,0
+3086,2013,10,4,Strongtechnology,"Kalamazoo, MI",Raw Materials,Out of Spec,Impact,Mechanicals,356,0,0,27,0,6,0,0
+3168,2013,11,4,Ganjazone,"Detroit, MI",Electrolytes,Missing Components,Impact,Packaging,11570,0,0,155,0,21,0,0
+4238,2014,12,4,Reddoit,"Davenport, IA",Corrugate,Too Stiff,Impact,Logistics,1335,0,0,54,0,687,0,0
+5311,2014,6,2,Sanlab,"Monon, IN",Corrugate,Misc,Rejected,Goods & Services,1985,0,0,234,0,123,0,0
+4262,2014,12,4,Yearlex,"Northbrook, IL",Labels,Missing Labels,Impact,Packaging,11036,0,0,305,0,40,0,0
+4204,2014,11,4,Quotelane,"Bangor, MI",Labels,Wrong Registration,Impact,Logistics,5518,0,0,225,0,364,0,0
+2651,2013,4,2,Dentocity,"Monon, IN",Labels,Roll Tension,Impact,Goods & Services,7120,0,0,51,0,29,0,0
+2811,2013,6,2,Xx-way,"Rockford, IL",Corrugate,Gap Variation,Impact,Packaging,0,0,0,50,0,125,0,0
+3286,2013,12,4,Scotquote,"Madison, WI",Corrugate,Warping,Impact,Logistics,0,0,0,106,0,48,0,0
+4758,2013,9,3,Fax-ex,"Indianapolis, IN",Raw Materials,Out of Spec,Rejected,Mechanicals,1335,0,0,255,0,27,0,0
+2648,2013,4,2,Quotelane,"Chicago, IL",Labels,Wrong Ink,Impact,Materials & Components,27,0,0,126,0,37,0,0
+2527,2013,2,1,Ganjazone,"Detroit, MI",Electrolytes,Open Caps,Impact,Packaging,4806,0,0,23,0,0,0,0
+3954,2014,8,3,Instrip,"Rockford, IL",Carton,Bad Bond,Impact,Packaging,6675,0,0,210,0,51,0,0
+4024,2014,9,3,Plustax,"Springfield, IL",Controllers,Warped,Impact,Logistics,2,0,0,363,0,236,0,0
+3692,2014,4,2,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,534,0,0,167,0,494,0,0
+5437,2014,8,3,O-ace,"Joliet, IL",Electrolytes,Incorrect Dimensions,Rejected,Packaging,78231,0,0,24,0,0,0,0
+2875,2013,7,3,Reddoit,"Springfield, IL",Corrugate,Folding - Wrong Crease,Impact,Logistics,107,0,0,139,0,209,0,0
+2950,2013,8,3,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,0,0,0,90,0,261,0,0
+3950,2014,8,3,Sanin,"Bangor, MI",Controllers,Foreign objects found,Impact,Logistics,75757,0,0,175,0,44,0,0
+503,2013,6,2,Bamtechnology,"Detroit, MI",Labels,Missing Labels,No Impact,Packaging,48060,0,0,106,0,13,0,0
+3861,2014,7,3,Scotquote,"Madison, WI",Corrugate,Wrong Fasteners,Impact,Logistics,2136,0,0,196,0,117,0,0
+5829,2014,11,4,Gravemedia,"Monon, IN",Film,Film Not Intact,Rejected,Goods & Services,64086,0,0,382,0,6,0,0
+4292,2014,12,4,Sanin,"Cincinnati, OH",Controllers,Wrong Tails,Impact,Logistics,2,0,0,310,0,61,0,0
+4732,2013,9,3,Zoofan,"Monon, IN",Raw Materials,Wrong Shade of Color,Rejected,Goods & Services,936,0,0,118,0,24,0,0
+2810,2013,6,2,Xx-way,"Rockford, IL",Corrugate,Skewed,Impact,Packaging,0,0,0,49,0,124,0,0
+3844,2014,7,3,Reddoit,"Springfield, IL",Corrugate,Poor Pairing,Impact,Logistics,178,0,0,336,0,552,0,0
+3419,2014,1,1,Quotelane,"Madison, WI",Labels,Bad Labels,Impact,Logistics,11125,0,0,125,0,174,0,0
+4075,2014,10,4,Reddoit,"Cincinnati, OH",Corrugate,Wrong Fasteners,Impact,Logistics,67,0,0,238,0,641,0,0
+3722,2014,5,2,Keyzunbase,"Bangor, MI",Drives,Misc,Impact,Logistics,9,0,0,130,0,33,0,0
+5103,2014,3,1,Solholdings,"Detroit, MI",Molds,Spring damanged,Rejected,Packaging,70008,0,0,228,0,35,0,0
+3032,2013,9,3,Vaiazozice,"Detroit, MI",Pump,Bad Fill,Impact,Packaging,6675,0,0,130,1,2,0,0
+2706,2013,4,2,Xx-way,"Detroit, MI",Corrugate,Gap Variation,Impact,Packaging,1869,0,0,56,0,75,0,0
+763,2013,10,4,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,No Impact,Logistics,9,0,0,103,0,327,0,0
+3063,2013,9,3,Xx-way,"Northbrook, IL",Corrugate,Bad Seams,Impact,Packaging,54,0,0,103,0,152,0,0
+4394,2013,2,1,Instrip,"Rockford, IL",Carton,Inside Scoring,Rejected,Packaging,15764,0,0,17,0,4,0,0
+2659,2013,4,2,Ganjazone,"Madison, WI",Electrolytes,Misc,Impact,Logistics,0,0,0,25,0,6,0,0
+5175,2014,4,2,Ontotam,"Rockford, IL",Carton,Sealed Together Internally,Rejected,Packaging,45978,0,0,134,0,101,0,0
+3248,2013,12,4,Reddoit,"Springfield, IL",Corrugate,Weak Walls,Impact,Logistics,401,0,0,210,0,374,0,0
+2556,2013,3,1,Scotquote,"Madison, WI",Corrugate,Bad Seams,Impact,Logistics,134,0,0,21,0,6,0,0
+2707,2013,4,2,Xx-way,"Detroit, MI",Corrugate,Wrong  Size,Impact,Packaging,2136,0,0,57,0,76,0,0
+5330,2014,6,2,Quotelane,"Green Bay, WI",Film,Split Seams,Rejected,Mechanicals,16951,0,0,89,0,279,0,0
+4648,2013,6,2,Bamtechnology,"Detroit, MI",Labels,No Print,Rejected,Packaging,7120,0,0,94,0,10,0,0
+3528,2014,3,1,Subdrill,"Indianapolis, IN",Controllers,Bad Seams,Impact,Mechanicals,10,0,0,539,0,195,0,0
+5906,2014,12,4,Vaiazozice,"Detroit, MI",Pump,Misc,Rejected,Packaging,42720,0,0,418,0,16,0,0
+3189,2013,11,4,Quotelane,"Naperville, IL",Labels,Cut Box,Impact,Logistics,668,0,0,89,0,107,0,0
+5446,2014,8,3,Scotquote,"Naperville, IL",Corrugate,Too Stiff,Rejected,Logistics,2492,0,0,194,0,120,0,0
+2640,2013,3,1,Xx-way,"Northbrook, IL",Corrugate,Bad Seams,Impact,Packaging,54,0,0,49,0,57,0,0
+3544,2014,3,1,Xx-way,"Detroit, MI",Corrugate,Bad Seams,Impact,Packaging,267,0,0,232,0,257,0,0
+2799,2013,6,2,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,534,0,0,109,0,149,0,0
+3116,2013,10,4,Planethouse,"Northbrook, IL",Hardware,No Fill,Impact,Packaging,18,0,0,115,0,17,0,0
+3165,2013,11,4,Xx-way,"Northbrook, IL",Corrugate,Skewed,Impact,Packaging,178,0,0,133,0,183,0,0
+2601,2013,3,1,Quotelane,"Indianapolis, IN",Film,Creases / Wrinkles,Impact,Mechanicals,19,0,0,135,0,21,0,0
+4827,2013,10,4,Xx-way,"Detroit, MI",Corrugate,Bad Seams,Rejected,Packaging,1803,0,0,144,0,164,0,0
+2536,2013,3,1,Hottaxon,"Detroit, MI",Electrolytes,Open Caps,Impact,Packaging,60075,0,0,28,0,0,0,0
+1486,2014,5,2,Ontotam,"Rockford, IL",Carton,Misc,No Impact,Packaging,7,0,0,153,0,108,0,0
+4409,2013,2,1,Fax-ex,"Indianapolis, IN",Raw Materials,Out of Spec,Rejected,Mechanicals,12763,0,0,69,0,9,0,0
+3962,2014,8,3,Xx-way,"Northbrook, IL",Corrugate,Wrong Fasteners,Impact,Packaging,445,0,0,263,0,356,0,0
+4569,2013,4,2,Plustax,"Springfield, IL",Controllers,Warped,Rejected,Logistics,53400,0,0,80,0,41,0,0
+3191,2013,11,4,Instrip,"Rockford, IL",Carton,Unsealed Cartons,Impact,Packaging,16421,0,0,93,0,30,0,0
+3555,2014,3,1,Quotelane,"Indianapolis, IN",Film,No Adhesive,Impact,Mechanicals,0,0,0,551,0,202,0,0
+2737,2013,4,2,Xx-way,"Detroit, MI",Corrugate,Bad Seams,Impact,Packaging,926,0,0,61,0,82,0,0
+2895,2013,7,3,Dentocity,"Chicago, IL",Film,Tension Issues,Impact,Materials & Components,4232,0,0,232,0,54,0,0
+3391,2014,1,1,Quotelane,"Indianapolis, IN",Labels,Splice,Impact,Mechanicals,134,0,0,453,0,158,0,0
+3221,2013,11,4,Plustax,"Springfield, IL",Batteries,Warped,Impact,Logistics,356,0,0,207,0,97,0,0
+5078,2014,2,1,J-lax,"Skokie, IL",Raw Materials,Wrong material,Rejected,Mechanicals,6408,0,0,47,0,21,0,0
+2398,2013,1,1,Damdexon,"Toledo, OH",Corrugate,Bad Seams,Impact,Mechanicals,1602,0,1,1,0,0,0,0
+4412,2013,2,1,Xx-way,"Rockford, IL",Corrugate,Warping,Rejected,Packaging,668,0,0,20,0,24,0,0
+2476,2013,2,1,Plustax,"Springfield, IL",Controllers,Warped,Impact,Logistics,534,0,0,19,0,7,0,0
+2579,2013,3,1,Xx-way,"Detroit, MI",Corrugate,Incorrect Vertical Size,Impact,Packaging,5607,0,0,36,0,50,0,0
+2820,2013,6,2,Xx-way,"Detroit, MI",Corrugate,Gap Variation,Impact,Packaging,5607,0,0,98,0,130,0,0
+725,2013,9,3,Recode,"Elgin, IL",Corrugate,Warping,No Impact,Mechanicals,2163,0,0,27,0,23,0,0
+2681,2013,4,2,Reddoit,"Springfield, IL",Corrugate,Gap Variation,Impact,Logistics,45,0,0,59,0,101,0,0
+5638,2014,10,4,Ganjazone,"Detroit, MI",Electrolytes,Short Walls,Rejected,Packaging,12282,0,0,389,0,36,0,0
+4104,2014,10,4,Reddoit,"Springfield, IL",Corrugate,Errors in Packaging,Impact,Logistics,1585,0,0,384,0,655,0,0
+3911,2014,8,3,Solholdings,"Rockford, IL",Film,Printing Defect,Impact,Packaging,7743,0,0,206,0,76,0,0
+3284,2013,12,4,Reddoit,"Springfield, IL",Corrugate,Gap Variation,Impact,Logistics,45,0,0,223,0,382,0,0
+3475,2014,2,1,Plustax,"Davenport, IA",Controllers,Foreign objects found,Impact,Logistics,334,0,1,1,0,145,0,0
+4226,2014,11,4,Xx-way,"Northbrook, IL",Corrugate,Print defects,Impact,Packaging,534,0,0,299,0,396,0,0
+3710,2014,5,2,Xx-bam,"Elgin, IL",Motors,Out of Specification,Impact,Mechanicals,401,0,0,77,0,17,0,0
+2946,2013,8,3,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,890,0,0,158,0,259,0,0
+5332,2014,6,2,Ganjazone,"Detroit, MI",Electrolytes,Misc,Rejected,Packaging,18423,0,0,317,0,31,0,0
+2908,2013,7,3,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,89,0,0,67,0,223,0,0
+3322,2013,12,4,Scotquote,"Naperville, IL",Corrugate,Wrong  Size,Impact,Logistics,445,0,0,115,0,49,0,0
+3570,2014,3,1,Scotquote,"Madison, WI",Corrugate,Weak Walls,Impact,Logistics,534,0,0,155,0,74,0,0
+2509,2013,2,1,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,23,0,0,11,0,55,0,0
+5592,2014,9,3,Dentocity,"Monon, IN",Film,Film Not Sealing,Rejected,Goods & Services,11992,0,0,295,0,158,0,0
+4393,2013,2,1,Instrip,"Rockford, IL",Carton,Inside Scoring,Rejected,Packaging,52546,0,0,16,0,3,0,0
+4140,2014,10,4,Damdexon,"Cincinnati, OH",Corrugate,Wrong Fasteners,Impact,Logistics,356,0,0,258,0,51,0,0
+2597,2013,3,1,Instrip,"Rockford, IL",Carton,Unsealed Cartons,Impact,Packaging,45978,0,0,31,0,13,0,0
+3593,2014,3,1,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,23,0,0,146,0,452,0,0
+3325,2013,12,4,Ontotam,"Rockford, IL",Carton,Unsealed Cartons,Impact,Packaging,8758,0,0,106,0,76,0,0
+3516,2014,3,1,Xx-way,"Detroit, MI",Corrugate,Bad Seams,Impact,Packaging,1602,0,0,224,0,253,0,0
+3492,2014,2,1,Xx-way,"Northbrook, IL",Corrugate,Skewed,Impact,Packaging,67,0,0,196,0,247,0,0
+4297,2014,12,4,Plustax,"Cincinnati, OH",Batteries,Tubs Stuck,Impact,Logistics,0,0,0,314,0,306,0,0
+2507,2013,2,1,Subdrill,"Indianapolis, IN",Controllers,Print Problems,Impact,Mechanicals,3560,0,0,80,0,38,0,0
+2863,2013,6,2,Instrip,"Rockford, IL",Carton,Bad Carton Packaging,Impact,Packaging,45,0,0,56,0,16,0,0
+4286,2014,12,4,Dentocity,"Chicago, IL",Film,Expired,Impact,Materials & Components,7103,0,0,859,0,186,0,0
+3161,2013,11,4,Planethouse,"Northbrook, IL",Hardware,Missing Components,Impact,Packaging,6,0,0,130,0,19,0,0
+3901,2014,8,3,Technodax,"Bangor, MI",Molds,Contamination,Impact,Logistics,38,0,0,165,0,1,0,0
+2517,2013,2,1,Xx-way,"Northbrook, IL",Corrugate,Bad Seams,Impact,Packaging,483,0,0,16,0,31,0,0
+3569,2014,3,1,Scotquote,"Madison, WI",Corrugate,Bad Seams,Impact,Logistics,445,0,0,154,0,73,0,0
+2534,2013,3,1,Instrip,"Rockford, IL",Carton,Bad Carton Packaging,Impact,Packaging,26273,0,0,24,0,7,0,0
+4826,2013,10,4,Xx-way,"Detroit, MI",Corrugate,Bad Seams,Rejected,Packaging,579,0,0,143,0,163,0,0
+2732,2013,4,2,Quotelane,"Naperville, IL",Labels,Splice,Impact,Logistics,89,0,0,40,0,55,0,0
+5933,2014,12,4,Xx-bam,"Indianapolis, IN",Raw Materials,Wrong Shade of Color,Rejected,Mechanicals,625,0,0,873,0,42,0,0
+2961,2013,8,3,Xx-dotone,"Gary, IN",Carton,Bowed/Warped,Impact,Mechanicals,8811,0,0,21,0,6,0,0
+4158,2014,10,4,Planethouse,"Northbrook, IL",Hardware,Cut Wires,Impact,Packaging,141,0,0,292,0,66,0,0
+3122,2013,10,4,Plustax,"Springfield, IL",Batteries,Warped,Impact,Logistics,18178,0,0,190,0,91,0,0
+2913,2013,7,3,Reddoit,"Springfield, IL",Corrugate,Flaps - Incorrect Gap,Impact,Logistics,801,0,0,148,0,226,0,0
+3310,2013,12,4,Xx-way,"Detroit, MI",Corrugate,Wrong  Size,Impact,Packaging,2136,0,0,181,0,217,0,0
+2775,2013,5,2,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,89,0,0,98,0,139,0,0
+110,2013,2,1,Whitekix,"Monon, IN",Raw Materials,Foreign Material,No Impact,Goods & Services,18,0,0,25,0,0,0,0
+3041,2013,9,3,Dentocity,"Chicago, IL",Film,No Print,Impact,Materials & Components,8464,0,0,314,0,85,0,0
+2594,2013,3,1,Xx-way,"Detroit, MI",Corrugate,Skewed,Impact,Packaging,1402,0,0,40,0,51,0,0
+3428,2014,2,1,Planethouse,"Northbrook, IL",Hardware,Missing Components,Impact,Packaging,107,0,0,185,0,27,0,0
+3333,2014,1,1,Reddoit,"Madison, WI",Corrugate,Delamination,Impact,Logistics,134,0,0,115,0,395,0,0
+3655,2014,4,2,Trio-dax,"Chicago, IL",Glass,Damaged in Transit,Impact,Materials & Components,2430,0,0,560,0,175,0,0
+4121,2014,10,4,Plustax,"Milwaukee, WI",Electrolytes,Bad Fit,Impact,Logistics,49,0,0,67,0,265,0,0
+3355,2014,1,1,Xx-way,"Detroit, MI",Corrugate,Gap Variation,Impact,Packaging,12816,0,0,192,0,230,0,0
+3273,2013,12,4,Keyzunbase,"Detroit, MI",Molds,Contamination,Impact,Packaging,38876,0,0,176,0,13,0,0
+3999,2014,9,3,Ganjazone,"Detroit, MI",Electrolytes,Open Caps,Impact,Packaging,39160,0,0,375,0,32,0,0
+4181,2014,11,4,Reddoit,"Cincinnati, OH",Corrugate,Delamination,Impact,Logistics,89,0,0,276,0,678,0,0
+3929,2014,8,3,Reddoit,"Cincinnati, OH",Corrugate,Weak Walls,Impact,Logistics,45,0,0,200,0,579,0,0
+3306,2013,12,4,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,107,0,0,126,0,391,0,0
+3287,2013,12,4,Yearlex,"Joliet, IL",Labels,Incorrect Material,Impact,Packaging,26700,0,0,12,0,24,0,0
+3178,2013,11,4,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,534,0,0,198,0,354,0,0
+2652,2013,4,2,Yearlex,"Detroit, MI",Labels,Wrong Shade of Color,Impact,Packaging,4806,0,0,48,0,6,0,0
+4212,2014,11,4,Sanlab,"Bangor, MI",Corrugate,Errors in Packaging,Impact,Logistics,9,0,0,229,0,161,0,0
+3883,2014,7,3,Reddoit,"Cincinnati, OH",Corrugate,Scrap attached,Impact,Logistics,9,0,0,193,0,562,0,0
+2993,2013,9,3,Dentocity,"Monon, IN",Film,Slitting Erorrs,Impact,Goods & Services,4450,0,0,115,0,76,0,0
+2680,2013,4,2,Reddoit,"Springfield, IL",Film,Wrong Core,Impact,Logistics,178,0,0,58,0,100,0,0
+5284,2014,5,2,Zoodrill,"Toledo, OH",Film,Misc,Rejected,Mechanicals,14952,0,0,154,0,22,0,0
+2614,2013,3,1,Quotelane,"Indianapolis, IN",Film,No Adhesive,Impact,Mechanicals,0,0,0,141,0,27,0,0
+4572,2013,4,2,Dentocity,"Chicago, IL",Film,Tension Issues,Rejected,Materials & Components,7565,0,0,164,0,32,0,0
+1514,2014,5,2,Quotelane,"Indianapolis, IN",Film,Misc,No Impact,Mechanicals,223,0,0,642,0,272,0,0
+3497,2014,3,1,Planethouse,"Northbrook, IL",Hardware,Leaking Seals,Impact,Packaging,2225,0,0,201,0,34,0,0
+2394,2013,1,1,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,1068,0,1,3,1,2,1,1
+5221,2014,4,2,Quotelane,"Naperville, IL",Film,Split Seams,Rejected,Logistics,45,0,0,157,0,233,0,0
+5661,2014,10,4,Latgotrax,"Naperville, IL",Film,Film Not Intact,Rejected,Logistics,0,0,0,208,0,1,0,0
+2665,2013,4,2,Blueit,"Madison, WI",Carton,Misc,Impact,Logistics,18156,0,0,26,0,3,0,0
+3330,2013,12,4,Xx-way,"Detroit, MI",Corrugate,Delamination,Impact,Packaging,1602,0,0,184,0,220,0,0
+3776,2014,6,2,Reddoit,"Springfield, IL",Corrugate,Wrong Fasteners,Impact,Logistics,534,0,0,311,0,520,0,0
+3455,2014,2,1,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,36,0,0,254,0,422,0,0
+1617,2014,7,3,Keyzunbase,"Detroit, MI",Molds,Other,No Impact,Packaging,33820,0,0,344,0,40,0,0
+1181,2014,2,1,Ontotam,"Rockford, IL",Carton,Bad Carton Packaging,No Impact,Packaging,13137,0,0,115,0,87,0,0
+4404,2013,2,1,Xx-way,"Detroit, MI",Corrugate,Bad Seams,Rejected,Packaging,1803,0,0,20,0,23,0,0
+3439,2014,2,1,Sanlab,"Monon, IN",Corrugate,Incorrect Vertical Size,Impact,Goods & Services,18735,0,0,188,0,90,0,0
+4948,2013,12,4,Quotelane,"Indianapolis, IN",Labels,Split Seams,Rejected,Mechanicals,0,0,0,391,0,125,0,0
+5162,2014,3,1,Quotelane,"Indianapolis, IN",Film,Split Seams,Rejected,Mechanicals,0,0,0,590,0,219,0,0
+2821,2013,6,2,Reddoit,"Springfield, IL",Corrugate,Warping,Impact,Logistics,245,0,0,114,0,159,0,0
+3714,2014,5,2,Reddoit,"Cincinnati, OH",Corrugate,Poor Pairing,Impact,Logistics,0,0,0,171,0,501,0,0
+3915,2014,8,3,Scotquote,"Madison, WI",Corrugate,Errors in Packaging,Impact,Logistics,926,0,0,203,0,124,0,0
+3775,2014,6,2,Sanin,"Springfield, IL",Batteries,Defective Rims,Impact,Logistics,1424,0,0,310,0,33,0,0
+2738,2013,4,2,Xx-way,"Detroit, MI",Corrugate,Overlapping Seam,Impact,Packaging,1319,0,0,62,0,83,0,0
+3519,2014,3,1,Xx-way,"Detroit, MI",Corrugate,Bad Seams,Impact,Packaging,4272,0,0,227,0,256,0,0
+2962,2013,8,3,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,Impact,Logistics,1068,0,0,92,0,268,0,0
+3953,2014,8,3,Plustax,"Cincinnati, OH",Controllers,Warped,Impact,Logistics,0,0,0,203,0,220,0,0
+2938,2013,8,3,Sanlab,"Monon, IN",Corrugate,Shallow Slots,Impact,Goods & Services,2751,0,0,105,0,41,0,0
+5593,2014,9,3,Keyzunbase,"Detroit, MI",Molds,Incorrect Dimensions,Rejected,Packaging,23069,0,0,379,0,42,0,0
+4076,2014,10,4,Reddoit,"Cincinnati, OH",Corrugate,Errors in Packaging,Impact,Logistics,267,0,0,239,0,642,0,0
+3200,2013,11,4,Instrip,"Rockford, IL",Carton,Unsealed Cartons,Impact,Packaging,45978,0,0,96,0,33,0,0
+3399,2014,1,1,Scotquote,"Naperville, IL",Corrugate,Wrong  Size,Impact,Logistics,1869,0,0,125,0,54,0,0
+3493,2014,3,1,Instrip,"Rockford, IL",Carton,Inside Scoring,Impact,Packaging,54,0,0,124,0,38,0,0
+4156,2014,10,4,Damdexon,"Cincinnati, OH",Corrugate,Poor Pairing,Impact,Logistics,201,0,0,263,0,54,0,0
+2932,2013,8,3,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,23,0,0,155,0,248,0,0
+3243,2013,11,4,Xx-way,"Northbrook, IL",Corrugate,Bad Seams,Impact,Packaging,54,0,0,151,0,198,0,0
+3222,2013,11,4,Quotelane,"Northbrook, IL",Film,No Adhesive,Impact,Packaging,89,0,0,140,0,118,0,0
+3126,2013,10,4,Fax-ex,"Indianapolis, IN",Raw Materials,Out of Spec,Impact,Mechanicals,8883,0,0,325,0,35,0,0
+4234,2014,12,4,Xx-way,"Northbrook, IL",Corrugate,Gap Variation,Impact,Packaging,5607,0,0,302,0,398,0,0
+3042,2013,9,3,Reddoit,"Bangor, MI",Corrugate,Delamination,Impact,Logistics,2,0,0,35,0,306,0,0
+3345,2014,1,1,Xx-way,"Detroit, MI",Corrugate,Gap Variation,Impact,Packaging,1869,0,0,187,0,224,0,0
+4607,2013,5,2,Reddoit,"Madison, WI",Corrugate,Bad Seams,Rejected,Logistics,23,0,0,39,0,134,0,0
+4206,2014,11,4,Sanlab,"Bangor, MI",Corrugate,Too Stiff,Impact,Logistics,2225,0,0,226,0,160,0,0
+5456,2014,8,3,Fax-ex,"Indianapolis, IN",Raw Materials,Matts,Rejected,Mechanicals,1,0,0,679,0,60,0,0
+5585,2014,9,3,Instrip,"Rockford, IL",Carton,Too Heavy,Rejected,Packaging,52546,0,0,238,0,63,0,0
+3612,2014,3,1,Plustax,"Cincinnati, OH",Batteries,Foreign objects found,Impact,Logistics,5340,0,0,149,0,164,0,0
+2712,2013,4,2,Plustax,"Springfield, IL",Controllers,Warped,Impact,Logistics,42720,0,0,68,0,35,0,0
+3608,2014,3,1,Dentocity,"Bangor, MI",Film,Tension Issues,Impact,Logistics,2,0,0,116,0,121,0,0
+3706,2014,5,2,Sanlab,"Monon, IN",Corrugate,Gap Variation,Impact,Goods & Services,20631,0,0,228,0,119,0,0
+4298,2014,12,4,Plustax,"Cincinnati, OH",Controllers,Warped,Impact,Logistics,1,0,0,315,0,307,0,0
+4153,2014,10,4,Planethouse,"Northbrook, IL",Hardware,Wrong Shade of Color,Impact,Packaging,890,0,0,284,0,62,0,0
+714,2013,9,3,Reddoit,"Grand Rapids, MI",Corrugate,Gap Variation,No Impact,Electrical,227,0,0,68,0,313,0,0
+2708,2013,4,2,Xx-way,"Detroit, MI",Corrugate,Gap Variation,Impact,Packaging,10680,0,0,58,0,77,0,0
+2972,2013,8,3,Subdrill,"Indianapolis, IN",Controllers,Wrong Tails,Impact,Mechanicals,14,0,0,229,0,92,0,0
+4237,2014,12,4,Reddoit,"Davenport, IA",Corrugate,Wrong Fasteners,Impact,Logistics,17,0,0,53,0,686,0,0
+5474,2014,8,3,Quotelane,"Green Bay, WI",Film,Split Seams,Rejected,Mechanicals,8476,0,0,97,0,309,0,0
+2837,2013,6,2,Plustax,"Springfield, IL",Composites,Tubs Stuck,Impact,Logistics,320400,1,0,125,0,58,0,0
+4211,2014,11,4,Reddoit,"Cincinnati, OH",Corrugate,Weak Walls,Impact,Logistics,45,0,0,284,0,684,0,0
+5139,2014,3,1,Quotelane,"Naperville, IL",Film,Splice,Rejected,Logistics,9,0,0,148,0,212,0,0
+3465,2014,2,1,Sanlab,"Monon, IN",Corrugate,Dimensions - Bad Finishing,Impact,Goods & Services,445,0,0,194,0,96,0,0
+5333,2014,6,2,Vaiazoom,"Indianapolis, IN",Raw Materials,Foreign Material,Rejected,Mechanicals,54,0,0,652,0,10,0,0
+3888,2014,8,3,Sanlab,"Monon, IN",Corrugate,Warping,Impact,Goods & Services,677,0,0,246,0,135,0,0
+2790,2013,6,2,Plustax,"Madison, WI",Controllers,Opened containers,Impact,Logistics,321,0,0,43,0,48,0,0
+5023,2014,1,1,Sanlab,"Monon, IN",Corrugate,Warping,Rejected,Goods & Services,534,0,0,184,0,85,0,0
+2502,2013,2,1,Tamcan,"Milwaukee, WI",Electrolytes,Mixed Parts,Impact,Logistics,1,0,0,3,0,1,0,0
+3579,2014,3,1,Xx-way,"Rockford, IL",Corrugate,Flaps - Incorrect Gap,Impact,Packaging,18,0,0,129,0,270,0,0
+4128,2014,10,4,Keyzunbase,"Bangor, MI",Molds,Other,Impact,Logistics,18,0,0,210,0,49,0,0
+2727,2013,4,2,Yearlex,"Northbrook, IL",Labels,Print Impression,Impact,Packaging,10680,0,0,72,0,11,0,0
+3267,2013,12,4,Yearlex,"Northbrook, IL",Labels,Wrong Shade of Color,Impact,Packaging,5816,0,0,160,0,23,0,0
+4354,2013,1,1,Subdrill,"Indianapolis, IN",Composites,Foreign objects found,Rejected,Mechanicals,890,0,0,25,0,8,0,0
+3427,2014,2,1,Keyzunbase,"Northbrook, IL",Molds,Soft Parts,Impact,Packaging,67,0,0,184,0,18,0,0
+5399,2014,7,3,Sanlab,"Monon, IN",Corrugate,Liner Misalignment,Rejected,Goods & Services,1246,0,0,239,0,131,0,0
+410,2013,5,2,Quotelane,"Chicago, IL",Labels,Coating,No Impact,Materials & Components,37380,0,0,169,0,57,0,0
+4653,2013,6,2,Sanlab,"Monon, IN",Corrugate,Wrong  Size,Rejected,Goods & Services,178,0,0,69,0,27,0,0
+2899,2013,7,3,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,205,0,0,145,0,220,0,0
+2731,2013,4,2,Sanlab,"Bangor, MI",Corrugate,Warping,Impact,Logistics,979,0,0,19,0,26,0,0
+2493,2013,2,1,Sanlab,"Bangor, MI",Corrugate,Bad Seams,Impact,Logistics,2670,0,1,9,0,11,0,0
+549,2013,7,3,Quotelane,"Green Bay, WI",Labels,Slitting Erorrs,No Impact,Mechanicals,12905,0,0,29,0,79,0,0
+2459,2013,1,1,Reddoit,"Springfield, IL",Corrugate,Bad Seams,Impact,Logistics,107,0,0,17,0,31,0,0
+3589,2014,3,1,Reddoit,"Cincinnati, OH",Corrugate,Folding - Wrong Crease,Impact,Logistics,45,0,0,145,0,450,0,0
+5525,2014,9,3,Xx-bam,"Indianapolis, IN",Raw Materials,Foreign Material,Rejected,Mechanicals,8051,0,0,696,0,23,0,0
+4064,2014,10,4,Xx-way,"Detroit, MI",Corrugate,Skewed,Impact,Packaging,2492,0,0,390,0,375,0,0
+2606,2013,3,1,Reddoit,"Joliet, IL",Corrugate,False scores,Impact,Packaging,1602,0,0,3,0,83,0,0
+4120,2014,10,4,Gravemedia,"Skokie, IL",Film,Film Not Intact,Impact,Mechanicals,1153,0,0,87,0,4,0,0
+3368,2014,1,1,Plustax,"Springfield, IL",Controllers,Warped,Impact,Logistics,534,0,0,239,0,119,0,0
+3288,2013,12,4,Yearlex,"Joliet, IL",Labels,Incorrect Material,Impact,Packaging,26700,0,0,13,0,25,0,0
+765,2013,10,4,Reddoit,"Cincinnati, OH",Corrugate,Bad Seams,No Impact,Logistics,3293,0,0,106,0,333,0,0
+2745,2013,5,2,Ventocore,"Springfield, IL",Molds,Damaged Secondary Packaging,Impact,Logistics,45,0,0,83,0,5,0,0
+5125,2014,3,1,Xx-way,"Detroit, MI",Corrugate,Bad Flaps,Rejected,Packaging,1119,0,0,239,0,267,0,0
+4101,2014,10,4,Reddoit,"Springfield, IL",Corrugate,Poor Pairing,Impact,Logistics,526,0,0,381,0,652,0,0
+5434,2014,7,3,Planethouse,"Northbrook, IL",Hardware,Misc,Rejected,Packaging,35511,0,0,254,0,50,0,0
+3139,2013,10,4,Ontotam,"Monon, IN",Carton,Bad Seams,Impact,Goods & Services,17088,0,0,146,0,63,0,0
+3379,2014,1,1,Plustax,"Bangor, MI",Batteries,Warped,Impact,Logistics,517,0,0,65,0,126,0,0
+3220,2013,11,4,Reddoit,"Springfield, IL",Corrugate,Warping,Impact,Logistics,89,0,0,206,0,369,0,0
+5428,2014,7,3,Zuntexon,"Naperville, IL",Electrolytes,Bad Fit,Rejected,Logistics,88110,0,0,187,0,19,0,0
+2446,2013,1,1,Ontotam,"Monon, IN",Carton,Printing Defects,Impact,Goods & Services,8544,0,0,12,0,4,0,0
+3312,2013,12,4,Quotelane,"Indianapolis, IN",Labels,No Adhesive,Impact,Mechanicals,2,0,0,422,0,142,0,0
+3462,2014,2,1,Indibase,"Skokie, IL",Raw Materials,Foreign Material,Impact,Mechanicals,788,0,0,46,0,0,0,0
+2878,2013,7,3,Reddoit,"Madison, WI",Film,Wrong Size,Impact,Logistics,0,0,0,54,0,212,0,0
+5785,2014,10,4,Quotelane,"Northbrook, IL",Labels,Misc,Rejected,Packaging,5722,0,0,286,0,359,0,0
+4829,2013,10,4,Bamtechnology,"Detroit, MI",Labels,Print Impression,Rejected,Packaging,12994,0,0,146,0,18,0,0
+2553,2013,3,1,Plustax,"Springfield, IL",Batteries,Bad Print,Impact,Logistics,17088,0,0,29,0,15,0,0
+3972,2014,9,3,Solholdings,"Rockford, IL",Film,No Bar Code,Impact,Packaging,89,0,0,219,0,82,0,0
+2890,2013,7,3,Plustax,"Springfield, IL",Controllers,Warped,Impact,Logistics,53400,0,0,142,0,68,0,0
+4194,2014,11,4,Damdexon,"Cincinnati, OH",Corrugate,Incorrect Vertical Size,Impact,Logistics,45,0,0,277,0,59,0,0
+2747,2013,5,2,Tampquote,"Chicago, IL",Molds,Dents,Impact,Materials & Components,59007,0,0,168,0,11,0,0
+2964,2013,8,3,Plustax,"Springfield, IL",Batteries,Warped,Impact,Logistics,10858,0,0,160,0,77,0,0
+3670,2014,4,2,Plustax,"Bangor, MI",Batteries,Bad Tiles,Impact,Logistics,52,0,0,123,0,185,0,0
+386,2013,4,2,Silverfase,"Indianapolis, IN",Raw Materials,Out of Spec,No Impact,Mechanicals,0,0,0,183,0,9,0,0

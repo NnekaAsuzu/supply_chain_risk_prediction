@@ -1,0 +1,23 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# AutoML generated files
+models/automl_voting_ensembles/
+
+# Intermediate datasets
+data/staging/
+data/raw/
+data/processed/metrics_clean.csv
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Operating system and temporary Office files
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
